@@ -20,7 +20,7 @@ from datetime import datetime, timedelta, date
 # -----------------------------
 BOT_TOKEN = "858365596"
 ADMIN_ID = 778
-OWNER_USERNAME = "VIKRANT-project"
+OWNER_USERNAME = "dreamagent-xyz"
 
 # ꜰʀᴇᴇ ᴛɪᴇʀ ʟɪᴍɪᴛꜱ
 FREE_DAILY_LIMIT = 2

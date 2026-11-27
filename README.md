@@ -64,7 +64,7 @@ The bot operates through a high-concurrency lifecycle:
 
 ### 2. Clone & Install
 ```bash
-git clone https://github.com/vikrant-project/Nitro-SMS-Strike-Pro
+git clone https://github.com/dreamagent-xyz/Nitro-SMS-Strike-Pro
 cd Nitro-SMS-Strike-Pro
 pip install python-telegram-bot requests
 ```
